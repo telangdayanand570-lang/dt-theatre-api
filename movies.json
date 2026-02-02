@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Pushpa 2",
+    "image": "https://image.tmdb.org/t/p/w500/v9pi9p1S6idX6SVFpY7S896vIr.jpg",
+    "link": "https://www.youtube.com/watch?v=12345"
+  },
+  {
+    "id": 2,
+    "name": "Singham Again",
+    "image": "https://image.tmdb.org/t/p/w500/singham_poster.jpg",
+    "link": "https://www.youtube.com/watch?v=67890"
+  }
+]
